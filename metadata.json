@@ -1,0 +1,6 @@
+{
+  "name": "Data Science Digital Library — Mohan Babu University",
+  "description": "Centralized academic and professional learning platform for Mohan Babu University School of Computing covering Data Science, Cloud Computing, Practical Labs, Viva Practice, Hackathons, Projects, Skill Learn, and Careers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
